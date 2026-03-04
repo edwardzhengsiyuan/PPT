@@ -1,0 +1,12 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "src": "src/pages/Presentation.tsx"
+    }
+  ],
+  "components": [
+    {"name": "SlideNavigation", "src": "src/components/SlideNavigation.tsx"},
+    {"name": "SlideProgress", "src": "src/components/SlideProgress.tsx"}
+  ]
+}

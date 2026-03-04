@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>知命改命不认命 - 中国传统玄学通识指南</title>
+
+    <!-- Reveal.js 核心样式 (CDN) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.0.4/dist/reveal.css">
+    <!-- 使用 Serif 主题作为基础，后续覆盖 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.0.4/dist/theme/serif.css">
+
+    <style>
+        /* --- 全局字体与配色 --- */
+        :root {
+            --cinnabar-red: #9e2a2b; /* 朱砂红 */
+            --antique-gold: #b08d57; /* 仿古金 */
+            --text-dark: #333333;    /* 深灰 */
+            --bg-overlay: rgba(255, 255, 255, 0.92); /* 遮罩层颜色，高透明度白 */
+        }
+
+        .reveal {
+            font-family: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+            color: var(--text-dark);
+        }
+
+        /* --- 标题样式 --- */
+        .reveal h1, .reveal h2, .reveal h3, .reveal h4, .reveal h5, .reveal h6 {
+            font-family: "Noto Serif SC", "Songti SC", serif;
+            color: var(--cinnabar-red);
+            text-transform: none;
+            margin-bottom: 0.5em;
+        }
+
+        /* --- 遮罩层容器 (核心布局) --- */
+        /* 为每页内容添加一个半透明容器，提升可读性 */
+        .slide-container {
+            background-color: var(--bg-overlay);
+            padding: 40px 60px;
+            border-radius: 4px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border: 1px solid rgba(176, 141, 87, 0.3); /* 轻微的金边 */
+            text-align: left; /* 默认左对齐 */
+            max-width: 90%;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        /* 装饰性金线 */
+        .gold-line {
+            width: 80px;
+            height: 3px;
+            background-color: var(--antique-gold);
+            margin: 20px 0 30px 0;
+            border-radius: 2px;
+        }
+
+        /* --- 封面页特殊样式 --- */
+        .cover-container {
+            text-align: center;
+            padding-top: 80px;
+            padding-bottom: 80px;
+            border: 2px solid var(--antique-gold); /* 封面双线框 */
+            outline: 1px solid var(--antique-gold);
+            outline-offset: -10px;
+        }
+        
+        .cover-title {
+            font-size: 2.5em !important;
+            font-weight: bold;
+            letter-spacing: 0.1em;
+        }
+        
+        .cover-subtitle {
+            font-size: 1.2em !important;
+            color: var(--text-dark) !important;
+            margin-top: 20px;
+            font-weight: normal;
+        }
+
+        .cover-author {
+            margin-top: 60px;
+            font-size: 0.9em;
+            color: var(--antique-gold);
+        }
+
+        /* --- 列表样式 --- */
+        .reveal ul {
+            display: block;
+            margin-left: 1em;
+        }
+        .reveal ul li {
+            margin-bottom: 0.8em;
+            font-size: 0.9em;
+            line-height: 1.6;
+            list-style-type: none; /* 移除默认圆点 */
+            position: relative;
+            padding-left: 1em;
+        }
+        /* 自定义列表符号 */
+        .reveal ul li::before {
+            content: "✦";
+            color: var(--antique-gold);
+            position: absolute;
+            left: -1em;
+            font-size: 0.8em;
+            top: 0.1em;
+        }
+
+        /* --- 双栏布局 --- */
+        .two-col {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 40px;
+        }
+        .col {
+            flex: 1;
+        }
+
+        /* --- 引用块样式 --- */
+        .reveal blockquote {
+            width: 90%;
+            margin: 20px auto;
+            padding: 20px 30px;
+            background: rgba(176, 141, 87, 0.1);
+            border-left: 6px solid var(--antique-gold);
+            font-style: italic;
+            box-shadow: none;
+            text-align: left;
+            font-size: 0.9em;
+        }
+
+        /* --- 辅助类 --- */
+        .text-center { text-align: center; }
+        .text-small { font-size: 0.7em; opacity: 0.8; }
+        
+        /* 调整 Reveal 默认间距 */
+        .reveal .slides > section {
+            padding: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+
+            <!-- 1. 封面页 -->
+            <section data-background-image="openpage.png" data-transition="fade">
+                <div class="slide-container cover-container">
+                    <h1 class="cover-title">知命改命不认命</h1>
+                    <div class="gold-line" style="margin: 30px auto;"></div>
+                    <h3 class="cover-subtitle">中国传统玄学通识指南</h3>
+                    <div class="cover-author">讲者：郑斯元</div>
+                </div>
+            </section>
+
+            <!-- 2. 引言 -->
+            <section data-background-image="background.png" data-transition="fade">
+                <div class="slide-container">
+                    <h2>引言：什么是玄学？</h2>
+                    <div class="gold-line"></div>
+                    <ul>
+                        <li><strong>破除迷信：</strong>它不是怪力乱神，而是古人对自然规律的观察总结。</li>
+                        <li><strong>宇宙信息学：</strong>将时间、空间、能量符号化的解释系统。</li>
+                        <li><strong>五术概念：</strong>山（修身）、医（中医）、命（命运）、相（观察）、卜（预测）。</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 3. 底层代码 -->
+            <section data-background-image="background.png" data-transition="fade">
+                <div class="slide-container">
+                    <h2>底层代码：阴阳与五行</h2>
+                    <div class="gold-line"></div>
+                    <div class="two-col">
+                        <div class="col">
+                            <h3>阴阳</h3>
+                            <p>万事万物的二元对立与统一。孤阴不生，独阳不长。它是动态的能量流转。</p>
+                        </div>
+                        <div class="col">
+                            <h3>五行</h3>
+                            <p>木、火、土、金、水。不仅是物质，更是五种能量状态的生克制化与动态平衡。</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. 天干地支 -->
+            <section data-background-image="background.png" data-transition="fade">
+                <div class="slide-container">
+                    <h2>天干地支是什么？</h2>
+                    <div class="gold-line"></div>
+                    <ul>
+                        <li><strong>时间编码系统：</strong>中国特有的60进制计数法。</li>
+                        <li><strong>四柱坐标：</strong>年、月、日、时分别对应不同的干支组合。</li>
+                        <li><strong>六十甲子：</strong>从甲子到癸亥，循环往复，记录宇宙磁场的变化周期。</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 5. 命理学的核心逻辑 -->
+            <section data-background-image="background.png" data-transition="fade">
+                <div class="slide-container">
+                    <h2>命理学的核心逻辑</h2>
+                    <div class="gold-line"></div>
+                    <ul>
+                        <li><strong>信息入口：</strong>出生时间（八字）是人与宇宙能量交互的初始代码。</li>
+                        <li><strong>八字即四柱：</strong>年柱查祖上，月柱看父母，日柱观自我，时柱问子息。</li>
+                        <li><strong>观大势：</strong>不纠结于细枝末节，而是看人生能量的分布与强弱。</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 6. 大运与流年 -->
+            <section data-background-image="background.png" data-transition="fade">
+                <div class="slide-container">
+                    <h2>大运与流年</h2>
+                    <div class="gold-line"></div>
+                    <ul>
+                        <li><strong>十年一运：</strong>大运决定了这十年的人生舞台背景和主基调。</li>
+                        <li><strong>流年叠加：</strong>每年的具体运势（如甲辰年）与大运、原局发生化学反应。</li>
+                        <li><strong>周期波动：</strong>人生没有直线，只有波峰波谷，理解周期才能顺势而为。</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 7. 卜：决策辅助 -->
+            <section data-background-image="background.png" data-transition="fade">
+                <div class="slide-container">
+                    <h2>卜：决策辅助工具</h2>
+                    <div class="gold-line"></div>
+                    <div class="two-col">
+                        <div class="col">
+                            <ul>
+                                <li><strong>常见工具：</strong>六爻、梅花易数、奇门遁甲。</li>
+                                <li><strong>核心用途：</strong>针对具体事件的短期趋势判断。</li>
+                                <li><strong>原则：</strong>问当下疑惑，不问宿命定数。</li>
+                            </ul>
+                        </div>
+                        <div class="col">
+                            <blockquote>
+                                “善易者不占。”<br>
+                                —— 当你理解了规律，便无需频繁占卜。
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 8. 相与风水 -->
+            <section data-background-image="background.png" data-transition="fade">
+                <div class="slide-container">
+                    <h2>相与风水</h2>
+                    <div class="gold-line"></div>
+                    <ul>
+                        <li><strong>环境影响气场：</strong>风水即“藏风聚气”，是空间环境心理学。</li>
+                        <li><strong>空间影响行为：</strong>居住环境的光线、布局直接影响人的情绪与决策。</li>
+                        <li><strong>相由心生：</strong>面相与手相是内在状态的外在显化，改变内心可改变外相。</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 9. 玄学的边界 -->
+            <section data-background-image="background.png" data-transition="fade">
+                <div class="slide-container">
+                    <h2>玄学的边界</h2>
+                    <div class="gold-line"></div>
+                    <blockquote>
+                        玄学提供的是“天气预报”，而不是“行程安排”。
+                    </blockquote>
+                    <ul>
+                        <li><strong>不能替代努力：</strong>好运是风，努力是帆。无帆之船，顺风也难行。</li>
+                        <li><strong>不能违背常识：</strong>任何预测都不能脱离现实社会的客观规律。</li>
+                        <li><strong>不能逃避责任：</strong>因果自负，不要将所有失败归咎于“命”。</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 10. 如何正确使用 -->
+            <section data-background-image="background.png" data-transition="fade">
+                <div class="slide-container">
+                    <h2>如何正确使用？</h2>
+                    <div class="gold-line"></div>
+                    <ul>
+                        <li><strong>建立认知结构：</strong>了解自己的性格出厂设置（优势与短板）。</li>
+                        <li><strong>趋势判断：</strong>在运势低谷时蓄力（潜龙勿用），在高峰时进取（飞龙在天）。</li>
+                        <li><strong>行动优化：</strong>根据五行喜忌，调整行业选择、合作伙伴与生活方式。</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 11. 案例页 -->
+            <section data-background-image="background.png" data-transition="fade">
+                <div class="slide-container">
+                    <h2>案例：认知升级与选择</h2>
+                    <div class="gold-line"></div>
+                    <p><strong>背景：</strong>某人命局“火炎土燥”，性格急躁，从事高频交易（火属性），长期焦虑失眠。</p>
+                    <p><strong>调整：</strong></p>
+                    <ul>
+                        <li><strong>知命：</strong>意识到自身能量过燥，需“水”调候。</li>
+                        <li><strong>改命（行动）：</strong>转行至物流航运（水属性）或做长线投资；生活中增加游泳运动。</li>
+                        <li><strong>结果：</strong>顺应了能量流向，心态平和，事业虽慢但稳。</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 12. 为什么现代人需要它 -->
+            <section data-background-image="background.png" data-transition="fade">
+                <div class="slide-container">
+                    <h2>为什么现代人需要它？</h2>
+                    <div class="gold-line"></div>
+                    <div class="two-col">
+                        <div class="col">
+                            <ul>
+                                <li><strong>缓解信息焦虑：</strong>在不确定的时代寻找确定的周期。</li>
+                                <li><strong>应对决策过载：</strong>提供多一个维度的参考坐标。</li>
+                                <li><strong>解决方向迷失：</strong>重新定位自我与世界的关系。</li>
+                            </ul>
+                        </div>
+                        <div class="col">
+                            <p style="font-size: 0.9em; color: #666; margin-top: 20px;">
+                                玄学是东方的心理咨询与生涯规划系统。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 13. 传统与现代结合 -->
+            <section data-background-image="background.png" data-transition="fade">
+                <div class="slide-container">
+                    <h2>传统与现代结合</h2>
+                    <div class="gold-line"></div>
+                    <ul>
+                        <li><strong>数据逻辑：</strong>古老的统计学与现代大数据分析的碰撞。</li>
+                        <li><strong>系统思维：</strong>将人看作一个开放系统，而非孤立个体。</li>
+                        <li><strong>AI辅助：</strong>利用AI处理繁杂的排盘与古籍检索，人脑负责核心的“象”与“意”的解读。</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 14. 总结页 -->
+            <section data-background-image="background.png" data-transition="fade">
+                <div class="slide-container text-center">
+                    <h2>总结</h2>
+                    <div class="gold-line" style="margin: 20px auto;"></div>
+                    <div style="font-size: 1.2em; line-height: 2; margin-top: 40px;">
+                        <p><strong>知命</strong>，是理解结构与边界。</p>
+                        <p><strong>改命</strong>，是优化选择与行动。</p>
+                        <p><strong>不认命</strong>，是永远保持生命的主体性。</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 15. Q&A -->
+            <section data-background-image="background.png" data-transition="fade">
+                <div class="slide-container text-center" style="padding: 100px 60px;">
+                    <h1 style="color: var(--cinnabar-red);">Q & A</h1>
+                    <div class="gold-line" style="margin: 30px auto;"></div>
+                    <p>感谢聆听，欢迎交流</p>
+                </div>
+            </section>
+
+        </div>
+    </div>
+
+    <!-- Reveal.js 核心脚本 (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@5.0.4/dist/reveal.js"></script>
+    <script>
+        // 初始化 Reveal.js
+        Reveal.initialize({
+            width: 1280,
+            height: 720, // 16:9 比例
+            margin: 0.04,
+            minScale: 0.2,
+            maxScale: 2.0,
+
+            controls: true,
+            progress: true,
+            center: true, // 垂直居中
+            hash: true,
+            slideNumber: 'c/t', // 显示页码
+            transition: 'fade', // 要求的转场效果
+
+            // 移动端优化
+            touch: true
+        });
+    </script>
+</body>
+</html>
